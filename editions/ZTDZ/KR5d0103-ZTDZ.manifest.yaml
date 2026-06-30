@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5d0103/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5d0103/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金丹真一論
+  date: '2015-08-29 02:05:07.872215'
+  source:
+    repository: kanripo
+    path: KR5d0103
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5d0103_000-ZTDZ.yaml, hash: 'sha256:6a4732331f36db5499b6258f35ac25ecddfcece6f76a5963a9b2859bc6499acb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5d0103_000-ZTDZ.markers.yaml, hash: 'sha256:4209c90acdda2a02ad6e163cd223875d7d72753887982d7286490eff10dd5b60'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5d0103_SJB_000-240153b
+    span:
+    - body
+    - 0
+    - 6541
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:7c156c606fc64574b89206ec45b70f75f494944b97c9fc5ea6ae69f9c7a978ff
